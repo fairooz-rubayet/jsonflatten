@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jsonflatten — flatten nested JSON to dot-paths and back.
+"""jsonflatten, flatten nested JSON to dot-paths and back.
 
     {"a": {"b": [1, 2]}}  <->  {"a.b.0": 1, "a.b.1": 2}
 
